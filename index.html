@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>나다움설계연구소 진단 도구</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Noto Sans KR', -apple-system, sans-serif;
+  background: #F8F9FB;
+  color: #2F2F2F;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+.logo-need { font-size: 28px; font-weight: 900; letter-spacing: 4px; margin-bottom: 0.3rem; }
+.logo-need .n  { color: #2979C8; }
+.logo-need .e1 { color: #3DAA6B; }
+.logo-need .e2 { color: #C9983A; }
+.logo-need .d  { color: #8B5CF6; }
+.logo-sub { font-size: 13px; color: #718096; letter-spacing: 1px; margin-bottom: 2.5rem; }
+h1 { font-size: 24px; font-weight: 700; color: #1E2761; margin-bottom: 0.5rem; text-align: center; }
+.subtitle { font-size: 14px; color: #718096; margin-bottom: 2.5rem; text-align: center; line-height: 1.7; }
+.cards { display: flex; flex-direction: column; gap: 1rem; width: 100%; max-width: 480px; }
+.card {
+  background: #fff;
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  padding: 1.75rem 1.5rem;
+  text-decoration: none;
+  color: inherit;
+  transition: box-shadow 0.18s, transform 0.18s;
+  display: block;
+}
+.card:hover { box-shadow: 0 6px 24px rgba(0,0,0,0.1); transform: translateY(-2px); }
+.card-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  padding: 3px 10px;
+  border-radius: 20px;
+  margin-bottom: 0.85rem;
+}
+.badge-need  { background: #EFF6FF; color: #2979C8; border: 1px solid #BFDBFE; }
+.badge-char  { background: #F3EFFE; color: #8B5CF6; border: 1px solid #DDD6FE; }
+.card-title { font-size: 18px; font-weight: 700; color: #1E2761; margin-bottom: 0.4rem; }
+.card-desc  { font-size: 13px; color: #718096; line-height: 1.65; margin-bottom: 1rem; }
+.card-meta  { display: flex; gap: 1rem; }
+.meta-item  { font-size: 12px; color: #A0AEC0; }
+.meta-item strong { color: #4A5568; font-weight: 600; }
+.card-arrow { float: right; font-size: 20px; color: #CBD5E0; margin-top: -2.4rem; }
+footer { margin-top: 3rem; font-size: 12px; color: #A0AEC0; text-align: center; line-height: 1.8; }
+</style>
+</head>
+<body>
+  <div class="logo-need">
+    <span class="n">N.</span><span class="e1">E.</span><span class="e2">E.</span><span class="d">D</span>
+  </div>
+  <div class="logo-sub">나다움설계연구소</div>
+  <h1>나다움 진단 도구</h1>
+  <p class="subtitle">우선가치가 선명하면, 모든 선택이 명료해집니다.<br>진단을 통해 지금의 나를 설계해보세요.</p>
+  <div class="cards">
+    <a class="card" href="NEED.html">
+      <div class="card-badge badge-need">N.E.E.D SCAN</div>
+      <div class="card-title">나다움 설계 현황 진단</div>
+      <div class="card-desc">욕구 읽기, 잡음 제거, 에너지 순환, 일상 설계 — 4단계 중 어디서 막혀 있는지 분석합니다.</div>
+      <div class="card-meta">
+        <span class="meta-item">소요시간 <strong>3~5분</strong></span>
+        <span class="meta-item">문항 수 <strong>12문항</strong></span>
+        <span class="meta-item">진단 영역 <strong>4단계</strong></span>
+      </div>
+      <div class="card-arrow">→</div>
+    </a>
+    <a class="card" href="5Character.html">
+      <div class="card-badge badge-char">에너지 경향성</div>
+      <div class="card-title">5러 에너지 성향 진단</div>
+      <div class="card-desc">열정러·협력러·안정러·장인러·모험러 — 여러분의 에너지 경향성을 파악하고 몰입 패턴을 이해합니다.</div>
+      <div class="card-meta">
+        <span class="meta-item">소요시간 <strong>5~7분</strong></span>
+        <span class="meta-item">문항 수 <strong>25문항</strong></span>
+        <span class="meta-item">유형 수 <strong>5가지</strong></span>
+      </div>
+      <div class="card-arrow">→</div>
+    </a>
+  </div>
+  <footer>
+    나다움은 발견이 아니라 설계다 · 나다움설계연구소 · 김수정 박사<br>
+    오늘도, 나답게. 한 걸음씩.
+  </footer>
+</body>
+</html>
